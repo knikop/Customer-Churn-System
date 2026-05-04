@@ -20,9 +20,9 @@ However, management has a concern:
 results are correct, stable, and reliable.” 
   
 Your team must: 
-• Analyze customer data 
-• Identify churn patterns 
-• Build predictive models 
-• Validate and challenge your own results 
-• Provide defensible business recommendations 
+ - Analyze customer data
+ - Identify churn patterns
+ - Build predictive models
+ - Validate and challenge your own results
+ - Provide defensible business recommendations 
 
