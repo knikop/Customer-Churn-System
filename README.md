@@ -10,7 +10,7 @@ Team Project
 
 ### Given Dataset: Telco_Customer_Churn.csv
 
-Each member of the team completed the project individually while sharing code and explinations to compare their results with each other. 
+Each member of the team completed the coding part of the project individually while sharing code and explinations to compare their results with each other. 
 Team consolidated findings within a Final Report.
 
 Overview
